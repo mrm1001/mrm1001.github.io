@@ -1,12 +1,14 @@
 <header class="site-header">
 
   <div class="wrapper">
-    {%- assign default_paths = site.pages | map: "path" -%}
-    {%- assign page_paths = site.minima.nav_pages | default: default_paths -%}
-    {%- assign page_titles = site.pages | map: 'title' | compact %}
+    {%- comment -%}
+      Use `minima.nav_pages` as the exact nav list. Unlike upstream Minima we do
+      not fall back to listing every page, so `nav_pages: []` yields an empty nav.
+    {%- endcomment -%}
+    {%- assign page_paths = site.minima.nav_pages -%}
     <a class="site-title" rel="author" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
 
-    {%- unless page_titles == empty %}
+    {%- unless page_paths == empty %}
       <nav class="site-nav">
         <input type="checkbox" id="nav-trigger" />
         <label for="nav-trigger">

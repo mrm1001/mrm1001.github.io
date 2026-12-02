@@ -14,11 +14,11 @@ theme: minima
 url: https://mrm1001.github.io
 baseurl: ""
 
-# Site navigation. The home page (About) is reached via the site title, so the
-# nav only needs to list the blog index. Add more pages here to grow the nav.
+# Site navigation. The home page is reached via the site title, and the blog is
+# linked from the home page, so the top-bar nav is intentionally empty. List
+# pages here (e.g. `- blog.md`) to add them to the nav.
 minima:
-  nav_pages:
-    - blog.md
+  nav_pages: []
   # Show the opening paragraph of each post beneath its title in the blog list.
   show_excerpts: true
 
