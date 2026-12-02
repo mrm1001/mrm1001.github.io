@@ -1,8 +1,8 @@
 ---
 layout: post
+title: "OCR & RAG over tables"
+description: "How adding context to tables extracted from PDFs can yield ~40% more accurate answers in a RAG pipeline."
 ---
-
-# OCR & RAG over tables
 
 In order to have a high-performance RAG pipeline, source documents need to be properly processed and embedded. If not, the correct documents are not retrieved, and the answers can be wildly inaccurate. In this post, I look at tables inside PDFs. I discuss some of the challenges of performing OCR with Vision-language (VLMs) foundational models today, and show how adding the context to a table can yield **~40% more accurate answers** compared to not adding the context.
 

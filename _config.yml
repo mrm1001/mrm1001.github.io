@@ -19,6 +19,8 @@ baseurl: ""
 minima:
   nav_pages:
     - blog.md
+  # Show the opening paragraph of each post beneath its title in the blog list.
+  show_excerpts: true
 
 # Build settings
 # --------------
